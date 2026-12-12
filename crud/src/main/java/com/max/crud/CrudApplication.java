@@ -31,5 +31,8 @@ public class CrudApplication {
     // save the student object
     System.out.println("Saving the student ...");
     studentDAO.save(tempStudent);
+
+    // display id of the saved student
+    System.out.println("Saved student. Generated id:" + tempStudent.getId());
   }
 }
