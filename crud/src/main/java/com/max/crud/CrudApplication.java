@@ -25,13 +25,18 @@ public class CrudApplication {
     };
   }
 
-  private void createStudent(StudentDAO studentDAO) {
+  private void createMultipleStudents(StudentDAO studentDAO) {
     // create the student object
     System.out.println("Creating 3 student objects...");
     Student tempStudent1 = new Student("Jennifer", "Doudna", "doudna@nobleprize.com");
     Student tempStudent2 = new Student("Demis", "Hassabbis", "hassabbis@deepmind.com");
     Student tempStudent3 = new Student("Dario", "Amodei", "Amodei@anthropic.com");
 
+    // save the student objects
+    System.out.println("Saving the students ...");
+    studentDAO.save(tempStudent1);
+    studentDAO.save(tempStudent2);
+    studentDAO.save(tempStudent3);
   }
 
   private void createStudent(StudentDAO studentDAO) {
