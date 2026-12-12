@@ -28,5 +28,8 @@ public class CrudApplication {
     System.out.println("Creating new student object...");
     Student tempStudent = new Student("Albert", "Einstein", "einstein@nobleprize.com");
 
+    // save the student object
+    System.out.println("Saving the student ...");
+    studentDAO.save(tempStudent);
   }
 }
