@@ -19,8 +19,19 @@ public class CrudApplication {
   public CommandLineRunner commandLineRunner(StudentDAO studentDAO) {
 
     return runner -> {
-      createStudent(studentDAO);
+      // createStudent(studentDAO);
+
+      createMultipleStudents(studentDAO);
     };
+  }
+
+  private void createStudent(StudentDAO studentDAO) {
+    // create the student object
+    System.out.println("Creating 3 student objects...");
+    Student tempStudent1 = new Student("Jennifer", "Doudna", "doudna@nobleprize.com");
+    Student tempStudent2 = new Student("Demis", "Hassabbis", "hassabbis@deepmind.com");
+    Student tempStudent3 = new Student("Dario", "Amodei", "Amodei@anthropic.com");
+
   }
 
   private void createStudent(StudentDAO studentDAO) {
