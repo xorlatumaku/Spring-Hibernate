@@ -46,7 +46,7 @@ public class Student {
     this.id = id;
   }
 
-  public void getFirstName() {
+  public String getFirstName() {
     return firstName;
   }
 
