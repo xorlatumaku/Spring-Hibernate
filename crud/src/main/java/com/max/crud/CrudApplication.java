@@ -44,6 +44,9 @@ public class CrudApplication {
     // retrieve student based on the id: primary key
     System.out.println("Retrieving student with id: " + theId);
     Student myStudent = studentDAO.findById(theId);
+
+    // display student
+    System.out.println("Found the student: " + myStudent);
   }
 
   private void createMultipleStudents(StudentDAO studentDAO) {
