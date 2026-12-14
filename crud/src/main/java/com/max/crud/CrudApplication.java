@@ -41,6 +41,10 @@ public class CrudApplication {
     int studentId = 1;
     System.out.println("Getting student with id: " + studentId);
     Student myStudent = studentDAO.findById(studentId);
+
+    // change first name to "Jen"
+    System.out.println("Updating student ...");
+    myStudent.setFirstName("Jen");
   }
 
   private void queryForStudentsByLastName(StudentDAO studentDAO) {
