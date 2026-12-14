@@ -36,6 +36,10 @@ public class CrudApplication {
     // save the student
     System.out.println("Saving the student ...");
     studentDAO.save(tempStudent);
+
+    // display id of the saved student
+    int theId = tempStudent.getId();
+    System.out.println("Saved student. Generated id: " + theId);
   }
 
   private void createMultipleStudents(StudentDAO studentDAO) {
