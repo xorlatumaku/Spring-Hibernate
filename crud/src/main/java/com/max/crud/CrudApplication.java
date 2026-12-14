@@ -45,6 +45,9 @@ public class CrudApplication {
     // change first name to "Jen"
     System.out.println("Updating student ...");
     myStudent.setFirstName("Jen");
+
+    // update the student
+    studentDAO.update(myStudent);
   }
 
   private void queryForStudentsByLastName(StudentDAO studentDAO) {
