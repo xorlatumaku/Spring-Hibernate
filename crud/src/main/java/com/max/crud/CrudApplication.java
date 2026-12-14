@@ -48,6 +48,9 @@ public class CrudApplication {
 
     // update the student
     studentDAO.update(myStudent);
+
+    // display the updated student
+    System.out.println("Update student: " + myStudent);
   }
 
   private void queryForStudentsByLastName(StudentDAO studentDAO) {
