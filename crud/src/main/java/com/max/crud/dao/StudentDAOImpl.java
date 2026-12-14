@@ -53,6 +53,8 @@ public class StudentDAOImpl implements StudentDAO {
 
     // set query parameters
     theQuery.setParameter("theData", theLastName);
-    return null;
+
+    // return query results
+    return theQuery.getResultList();
   }
 }
