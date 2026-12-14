@@ -40,6 +40,10 @@ public class CrudApplication {
     // display id of the saved student
     int theId = tempStudent.getId();
     System.out.println("Saved student. Generated id: " + theId);
+
+    // retrieve student based on the id: primary key
+    System.out.println("Retrieving student with id: " + theId);
+    Student myStudent = studentDAO.findById(theId);
   }
 
   private void createMultipleStudents(StudentDAO studentDAO) {
