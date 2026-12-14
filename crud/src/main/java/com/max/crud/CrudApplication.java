@@ -21,8 +21,17 @@ public class CrudApplication {
     return runner -> {
       // createStudent(studentDAO);
 
-      createMultipleStudents(studentDAO);
+      // createMultipleStudents(studentDAO);
+
+      readStudent(studentDAO);
     };
+  }
+
+  private void readStudent(StudentDAO studentDAO) {
+
+    // create a student object
+    System.out.println("Creating new student object ...");
+    Student tempStudent = new Student("Andrej", "Karpathy", "karpathy@anthropic.com");
   }
 
   private void createMultipleStudents(StudentDAO studentDAO) {
