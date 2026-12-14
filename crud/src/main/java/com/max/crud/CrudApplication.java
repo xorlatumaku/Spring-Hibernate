@@ -32,6 +32,10 @@ public class CrudApplication {
     // create a student object
     System.out.println("Creating new student object ...");
     Student tempStudent = new Student("Andrej", "Karpathy", "karpathy@anthropic.com");
+
+    // save the student
+    System.out.println("Saving the student ...");
+    studentDAO.save(tempStudent);
   }
 
   private void createMultipleStudents(StudentDAO studentDAO) {
