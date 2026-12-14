@@ -1,5 +1,7 @@
 package com.max.crud;
 
+import java.util.List;
+
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -23,8 +25,17 @@ public class CrudApplication {
 
       // createMultipleStudents(studentDAO);
 
-      readStudent(studentDAO);
+      // readStudent(studentDAO);
+
+      queryForStudents(studentDAO);
     };
+  }
+
+  private void queryForStudents(StudentDAO studentDAO) {
+
+    // get a list of students
+    List<Student> theStudents = studentDAO.findAll();
+
   }
 
   private void readStudent(StudentDAO studentDAO) {
