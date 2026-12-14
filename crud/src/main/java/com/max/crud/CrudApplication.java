@@ -27,8 +27,17 @@ public class CrudApplication {
 
       // readStudent(studentDAO);
 
-      queryForStudents(studentDAO);
+      // queryForStudents(studentDAO);
+
+      queryForStudentsByLastName(studentDAO);
     };
+  }
+
+  private void queryForStudentsByLastName(StudentDAO studentDAO) {
+
+    // get a list of students
+    List<Student> theStudents = studentDAO.findByLastName("Karpathy");
+
   }
 
   private void queryForStudents(StudentDAO studentDAO) {
