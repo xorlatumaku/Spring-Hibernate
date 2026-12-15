@@ -23,5 +23,5 @@ public interface StudentDAO {
 
   void delete(Integer id);
 
-  int deletetAll();
+  int deleteAll();
 }
