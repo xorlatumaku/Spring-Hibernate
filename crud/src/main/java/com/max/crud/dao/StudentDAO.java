@@ -4,6 +4,8 @@ import java.util.List;
 
 import com.max.crud.entity.Student;
 
+import jakarta.persistence.criteria.CriteriaBuilder.In;
+
 /**
  * StudentDAO
  */
@@ -18,4 +20,6 @@ public interface StudentDAO {
   List<Student> findByLastName(String theLastName);
 
   void update(Student theStudent);
+
+  void delete(Integer id);
 }
