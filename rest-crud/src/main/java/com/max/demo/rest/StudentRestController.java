@@ -9,6 +9,8 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.max.demo.entity.Student;
 
+import jakarta.annotation.PostConstruct;
+
 /**
  * StudentRestController
  */
@@ -17,15 +19,23 @@ import com.max.demo.entity.Student;
 @RequestMapping("/api")
 public class StudentRestController {
 
-  // define endpoint for "/students" - return a list of students
-  @GetMapping("/students")
-  public List<Student> getStudents() {
+  private List<Student> theStudents;
 
-    List<Student> theStudents = new ArrayList<>();
+  // define @PostConstruct to load the student data ... only once!
+  @PostConstruct
+  public void loadData() {
+    theStudents = new ArrayList<>();
 
     theStudents.add(new Student("Albert", "Einstein"));
     theStudents.add(new Student("Jennifer", "Doudna"));
     theStudents.add(new Student("Demis", "Hassabis"));
+
+  }
+
+  // define endpoint for "/students" - return a list of students
+  @GetMapping("/students")
+  public List<Student> getStudents() {
+
     return theStudents;
   }
 }
