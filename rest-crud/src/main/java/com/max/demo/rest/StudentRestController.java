@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -37,5 +38,12 @@ public class StudentRestController {
   public List<Student> getStudents() {
 
     return theStudents;
+  }
+
+  // define endpoint as "/students/{studentId}" - return student at index
+  @GetMapping("/students/{studentId}")
+  public Student getStudent(@PathVariable int studentId) {
+    // index into the list
+    return theStudents.get(studentId);
   }
 }
