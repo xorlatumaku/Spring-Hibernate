@@ -3,6 +3,7 @@ package com.max.demo.rest;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -64,6 +65,7 @@ public class StudentRestController {
 
     StudentErrorResponse error = new StudentErrorResponse();
 
+    error.setStatus(HttpStatus.NOT_FOUND.value());
     // return ResponseEntity
 
     return null;
