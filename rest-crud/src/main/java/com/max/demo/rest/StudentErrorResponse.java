@@ -14,4 +14,10 @@ public class StudentErrorResponse {
   public StudentErrorResponse() {
 
   }
+
+  public StudentErrorResponse(int status, String message, long timeStamp) {
+    this.status = status;
+    this.message = message;
+    this.timeStamp = timeStamp;
+  }
 }
