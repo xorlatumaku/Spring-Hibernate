@@ -66,6 +66,7 @@ public class StudentRestController {
     StudentErrorResponse error = new StudentErrorResponse();
 
     error.setStatus(HttpStatus.NOT_FOUND.value());
+    error.setMessage(exc.getMessage());
     // return ResponseEntity
 
     return null;
