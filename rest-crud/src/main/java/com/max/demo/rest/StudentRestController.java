@@ -68,8 +68,9 @@ public class StudentRestController {
     error.setStatus(HttpStatus.NOT_FOUND.value());
     error.setMessage(exc.getMessage());
     error.setTimeStamp(System.currentTimeMillis());
+
     // return ResponseEntity
 
-    return null;
+    return new ResponseEntity<>(error, HttpStatus.NOT_FOUND);
   }
 }
