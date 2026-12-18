@@ -34,6 +34,7 @@ public class EmployeeDAOJpaImpl implements EmployeeDAO {
     // execute query and get result list
     List<Employee> employees = theQuery.getResultList();
 
-    return null;
+    // return the results
+    return employees;
   }
 }
