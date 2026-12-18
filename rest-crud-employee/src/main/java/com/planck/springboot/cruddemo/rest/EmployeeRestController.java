@@ -1,0 +1,22 @@
+package com.planck.springboot.cruddemo.rest;
+
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.planck.springboot.cruddemo.dao.EmployeeDAO;
+
+/**
+ * EmployeeRestController
+ */
+@RestController
+@RequestMapping("/api")
+public class EmployeeRestController {
+
+  private EmployeeDAO employeeDAO;
+
+  // inject employee dao (use constructor injection)
+  public EmployeeRestController(EmployeeDAO theEmployeeDAO) {
+    employeeDAO = theEmployeeDAO;
+  }
+
+}
