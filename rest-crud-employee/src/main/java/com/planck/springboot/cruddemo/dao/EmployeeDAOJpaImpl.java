@@ -8,6 +8,7 @@ import org.springframework.stereotype.Repository;
 import com.planck.springboot.cruddemo.entity.Employee;
 
 import jakarta.persistence.EntityManager;
+import jakarta.persistence.TypedQuery;
 
 /**
  * EmployeeDAOJpaImpl
@@ -26,6 +27,10 @@ public class EmployeeDAOJpaImpl implements EmployeeDAO {
 
   @Override
   public List<Employee> findAll() {
+
+    // create a query
+    TypedQuery<Employee> theQuery = entityManager.createQuery("from Employee", Employee.class);
+
     return null;
   }
 }
