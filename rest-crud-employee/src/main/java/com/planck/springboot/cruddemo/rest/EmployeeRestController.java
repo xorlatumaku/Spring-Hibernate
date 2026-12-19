@@ -14,6 +14,8 @@ import org.springframework.web.bind.annotation.RestController;
 import com.planck.springboot.cruddemo.entity.Employee;
 import com.planck.springboot.cruddemo.service.EmployeeService;
 
+import tools.jackson.databind.json.JsonMapper;
+
 /**
  * EmployeeRestController
  */
@@ -23,10 +25,13 @@ public class EmployeeRestController {
 
   private EmployeeService employeeService;
 
+  private JsonMapper jsonMapper;
+
   // inject employee service (use constructor injection)
   @Autowired
-  public EmployeeRestController(EmployeeService theEmployeeService) {
+  public EmployeeRestController(EmployeeService theEmployeeService, JsonMapper theJsonMapper) {
     employeeService = theEmployeeService;
+    jsonMapper = theJsonMapper;
   }
 
   // expose "/employees" and return a list of employees
