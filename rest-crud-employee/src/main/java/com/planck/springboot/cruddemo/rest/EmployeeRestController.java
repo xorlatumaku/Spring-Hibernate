@@ -2,12 +2,13 @@ package com.planck.springboot.cruddemo.rest;
 
 import java.util.List;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.planck.springboot.cruddemo.dao.EmployeeDAO;
 import com.planck.springboot.cruddemo.entity.Employee;
+import com.planck.springboot.cruddemo.service.EmployeeService;
 
 /**
  * EmployeeRestController
@@ -16,17 +17,18 @@ import com.planck.springboot.cruddemo.entity.Employee;
 @RequestMapping("/api")
 public class EmployeeRestController {
 
-  private EmployeeDAO employeeDAO;
+  private EmployeeService employeeService;
 
-  // inject employee dao (use constructor injection)
-  public EmployeeRestController(EmployeeDAO theEmployeeDAO) {
-    employeeDAO = theEmployeeDAO;
+  // inject employee service (use constructor injection)
+  @Autowired
+  public EmployeeRestController(EmployeeService theEmployeeService) {
+    employeeService = theEmployeeService;
   }
 
   // expose "/employees" and return a list of employees
   @GetMapping("/employees")
   public List<Employee> findAll() {
-    return employeeDAO.findAll();
+    return employeeService.findAll();
   }
 
 }
