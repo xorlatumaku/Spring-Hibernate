@@ -87,5 +87,7 @@ public class EmployeeRestController {
     if (patchPayload.containsKey("id")) {
       throw new RuntimeException("Employee id not allowed in request body - " + employeeId);
     }
+
+    Employee patchedEmployee = jsonMapper.updateValue(tempEmployee, patchPayload);
   }
 }
