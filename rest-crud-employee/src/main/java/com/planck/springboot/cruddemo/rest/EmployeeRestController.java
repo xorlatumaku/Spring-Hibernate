@@ -91,5 +91,7 @@ public class EmployeeRestController {
     Employee patchedEmployee = jsonMapper.updateValue(tempEmployee, patchPayload);
 
     Employee dbEmployee = employeeService.save(patchedEmployee);
+
+    return dbEmployee;
   }
 }
