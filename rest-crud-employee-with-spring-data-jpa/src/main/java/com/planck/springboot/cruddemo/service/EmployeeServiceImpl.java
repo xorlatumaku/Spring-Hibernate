@@ -1,12 +1,13 @@
 package com.planck.springboot.cruddemo.service;
 
 import java.util.List;
+import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import com.planck.springboot.cruddemo.entity.Employee;
-import com.planck.springboot.cruddemo.dao.EmployeeRespository;
+import com.planck.springboot.cruddemo.dao.EmployeeRepository;
 
 /**
  * EmployeeServiceImpl
@@ -14,11 +15,11 @@ import com.planck.springboot.cruddemo.dao.EmployeeRespository;
 @Service
 public class EmployeeServiceImpl implements EmployeeService {
 
-  private EmployeeRepository EmployeeRepository;
+  private EmployeeRepository employeeRepository;
 
   @Autowired
   public EmployeeServiceImpl(EmployeeRepository theEmployeeRepository) {
-    EmployeeRepository = theEmployeeRepository;
+    employeeRepository = theEmployeeRepository;
   }
 
   @Override
