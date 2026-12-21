@@ -29,7 +29,14 @@
 	<properties>
 		<java.version>25</java.version>
 	</properties>
-	<dependencies>
+  <dependencies>
+
+    <!-- Add dependency for Spring Data REST -->
+    <dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-rest</artifactId>
+		</dependency>
+
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-data-jpa</artifactId>
