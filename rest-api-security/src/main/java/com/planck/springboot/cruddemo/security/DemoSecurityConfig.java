@@ -16,7 +16,7 @@ public class DemoSecurityConfig {
   public InMemoryUserDetailsManager userDetailsManager() {
 
     UserDetails hassabbis = User.builder()
-        .username("john")
+        .username("hassabbis")
         .password("{noop}test123")
         .roles("EMPLOYEE")
         .build();
