@@ -46,7 +46,7 @@ public class DemoSecurityConfig {
         .requestMatchers(HttpMethod.GET, "/members").hasRole("EMPLOYEE")
         .requestMatchers(HttpMethod.GET, "/members/**").hasRole("EMPLOYEE")
         .requestMatchers(HttpMethod.POST, "/members").hasRole("MANAGER")
-        .requestMatchers(HttpMethod.PUT, "/members").hasRole("MANAGER")
+        .requestMatchers(HttpMethod.PUT, "/members/**").hasRole("MANAGER")
         .requestMatchers(HttpMethod.DELETE, "/members/**").hasRole("ADMIN"));
 
     // use HTTP Basic authentication
