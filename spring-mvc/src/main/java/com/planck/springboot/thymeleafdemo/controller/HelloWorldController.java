@@ -1,7 +1,10 @@
 package com.planck.springboot.thymeleafdemo.controller;
 
 import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.RequestMapping;
+
+import jakarta.servlet.http.HttpServletRequest;
 
 /**
  * HelloWorldController
@@ -18,6 +21,15 @@ public class HelloWorldController {
   // processForm controller
   @RequestMapping("/processForm")
   public String processForm() {
+    return "helloworld";
+  }
+
+  // read and add data to the model
+  @RequestMapping("/welcomeMessage")
+  public String welcomeMessage(HttpServletRequest request, Model model) {
+
+    // read request parameter from the HTML form
+    String theName = request.getParameter("studentName");
     return "helloworld";
   }
 }
