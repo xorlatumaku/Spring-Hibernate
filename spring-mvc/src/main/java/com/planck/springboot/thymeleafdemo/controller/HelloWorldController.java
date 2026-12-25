@@ -30,6 +30,9 @@ public class HelloWorldController {
 
     // read request parameter from the HTML form
     String theName = request.getParameter("studentName");
+
+    // convert the data to uppercase
+    theName = theName.toUpperCase();
     return "helloworld";
   }
 }
