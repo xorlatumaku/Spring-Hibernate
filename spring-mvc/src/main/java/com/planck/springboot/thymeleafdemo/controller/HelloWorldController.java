@@ -3,6 +3,7 @@ package com.planck.springboot.thymeleafdemo.controller;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 
 import jakarta.servlet.http.HttpServletRequest;
 
@@ -26,10 +27,7 @@ public class HelloWorldController {
 
   // read and add data to the model
   @RequestMapping("/welcomeMessage")
-  public String welcomeMessage(HttpServletRequest request, Model model) {
-
-    // read request parameter from the HTML form
-    String theName = request.getParameter("studentName");
+  public String welcomeMessage(@RequestParam("studentName") String theName, Model model) {
 
     // convert the data to uppercase
     theName = theName.toUpperCase();
