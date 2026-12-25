@@ -33,6 +33,9 @@ public class HelloWorldController {
 
     // convert the data to uppercase
     theName = theName.toUpperCase();
+
+    // add message to the model
+    model.addAttribute("message", result);
     return "helloworld";
   }
 }
