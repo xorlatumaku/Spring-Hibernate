@@ -32,13 +32,14 @@ public class HelloWorldController {
     String theName = request.getParameter("studentName");
 
     // create the message
-    String result = "Yello!" + theName;
+    String result = "Yello! " + theName;
 
     // convert the data to uppercase
     theName = theName.toUpperCase();
 
     // add message to the model
     model.addAttribute("message", result);
+
     return "helloworld";
   }
 }
