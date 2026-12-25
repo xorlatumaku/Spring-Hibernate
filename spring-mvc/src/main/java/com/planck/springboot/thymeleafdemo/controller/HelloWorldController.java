@@ -31,11 +31,11 @@ public class HelloWorldController {
     // read request parameter from the HTML form
     String theName = request.getParameter("studentName");
 
-    // create the message
-    String result = "Yello! " + theName;
-
     // convert the data to uppercase
     theName = theName.toUpperCase();
+
+    // create the message
+    String result = "Yello! " + theName;
 
     // add message to the model
     model.addAttribute("message", result);
