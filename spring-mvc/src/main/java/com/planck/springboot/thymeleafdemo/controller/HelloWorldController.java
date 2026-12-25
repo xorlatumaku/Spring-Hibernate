@@ -14,4 +14,10 @@ public class HelloWorldController {
   public String showForm() {
     return "helloworld-form";
   }
+
+  // processForm controller
+  @RequestMapping("/processForm")
+  public String processForm() {
+    return "helloworld";
+  }
 }
