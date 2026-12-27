@@ -1,5 +1,7 @@
 package com.planck.springboot.thymeleafdemo.model;
 
+import java.util.List;
+
 /**
  * Student
  */
@@ -9,6 +11,7 @@ public class Student {
   private String lastName;
   private String country;
   private String favoriteLanguage;
+  private List<String> favoriteSystems;
 
   public Student() {
 
