@@ -16,6 +16,14 @@
     <br><br>
     Last name: <input type="text" th:field="*{lastName}" />
     <br><br>
+    Country:
+    <select th:filed="*{country}">
+      <option th:value="Brazil">Brazil</option>
+      <option th:value="France">France</option>
+      <option th:value="Denmark">Denmark</option>
+      <option th:value="Sweden">Sweden</option>
+    </select>
+    <br><br>
     <input type="submit" value="Submit" />
   </form>
 </body>
