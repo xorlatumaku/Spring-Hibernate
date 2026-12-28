@@ -41,6 +41,9 @@ public class StudentController {
     // add the list of languages to the model
     theModel.addAttribute("languages", languages);
 
+    // add the list of systems to the model
+    theModel.addAttribute("systems", systems);
+
     return "student-form";
   }
 
