@@ -16,6 +16,14 @@ public class Customer {
 
   private int freePasses;
 
+  public int getFreePasses() {
+    return freePasses;
+  }
+
+  public void setFreePasses(int freePasses) {
+    this.freePasses = freePasses;
+  }
+
   public String getFirstName() {
     return firstName;
   }
