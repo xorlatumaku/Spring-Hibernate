@@ -17,4 +17,7 @@ public @interface CourseCode {
 
   // define default course code
   public String value() default "CSC";
+
+  // define default error message
+  public String message() default "must start with CSC";
 }
