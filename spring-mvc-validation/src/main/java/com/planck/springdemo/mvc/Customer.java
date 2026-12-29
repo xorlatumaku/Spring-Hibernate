@@ -14,6 +14,8 @@ public class Customer {
   @Size(min = 1, message = "is required")
   private String lastName = "";
 
+  private int freePasses;
+
   public String getFirstName() {
     return firstName;
   }
