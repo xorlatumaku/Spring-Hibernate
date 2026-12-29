@@ -6,6 +6,7 @@ import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
 import jakarta.validation.Constraint;
+import jakarta.validation.Payload;
 
 /**
  * CourseCode
@@ -23,4 +24,7 @@ public @interface CourseCode {
 
   // define default groups
   public Class<?>[] groups() default {};
+
+  // define default payloads
+  public Class<? extends Payload>[] payload() default {};
 }
