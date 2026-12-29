@@ -1,5 +1,7 @@
 package com.planck.springdemo.mvc;
 
+import com.planck.springdemo.mvc.validation.CourseCode;
+
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
@@ -25,6 +27,7 @@ public class Customer {
   @Pattern(regexp = "^[a-zA-Z0-9]{5}", message = "only 5 chars/digits")
   private String postalCode;
 
+  @CourseCode
   private String courseCode;
 
   public String getCourseCode() {
