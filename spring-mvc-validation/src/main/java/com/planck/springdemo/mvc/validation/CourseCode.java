@@ -20,4 +20,7 @@ public @interface CourseCode {
 
   // define default error message
   public String message() default "must start with CSC";
+
+  // define default groups
+  public Class<?>[] groups() default {};
 }
