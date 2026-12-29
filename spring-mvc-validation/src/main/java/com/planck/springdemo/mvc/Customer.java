@@ -20,6 +20,8 @@ public class Customer {
   @Max(value = 10, message = "must be less than or equal to ten")
   private int freePasses;
 
+  private String postalCode;
+
   public int getFreePasses() {
     return freePasses;
   }
