@@ -3,6 +3,7 @@ package com.planck.springdemo.mvc;
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
 /**
@@ -20,6 +21,7 @@ public class Customer {
   @Max(value = 10, message = "must be less than or equal to ten")
   private int freePasses;
 
+  @Pattern(regexp = "^[a-zA-Z0-9]{5}", message = "only 5 chars/digits")
   private String postalCode;
 
   public String getPostalCode() {
