@@ -52,5 +52,6 @@ public class EmployeeController {
   @PostMapping("/save")
   public String saveEmployee(@ModelAttribute("employee") Employee theEmployee) {
     employeeService.save(theEmployee);
+    return "redirect:/employees/list";
   }
 }
