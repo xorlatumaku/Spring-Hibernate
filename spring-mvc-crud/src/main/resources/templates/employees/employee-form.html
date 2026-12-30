@@ -21,6 +21,9 @@
     <div class="bg-white shadow-md rounded-lg border border-gray-200 p-6">
       <form th:action="@{/employees/save}" th:object="${employee}" method="post" class="space-y-5">
 
+        <!-- Hidden ID field (for updates as well as new records) -->
+        <input type="hidden" th:field="*{id}" />
+
       </form>
 
     </div>
