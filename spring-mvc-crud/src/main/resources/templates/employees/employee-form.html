@@ -24,6 +24,13 @@
         <!-- Hidden ID field (for updates as well as new records) -->
         <input type="hidden" th:field="*{id}" />
 
+        <!-- First Name -->
+        <div>
+          <label for="firstName" class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+          <input type="text" id="firstName" th:field="*{firstName}" placeholder="e.g. Dario" required
+            class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500" />
+        </div>
+
       </form>
 
     </div>
