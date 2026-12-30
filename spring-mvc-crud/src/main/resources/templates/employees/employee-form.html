@@ -16,6 +16,14 @@
       <h1 class="text-3xl font-bold text-gray-800">Employee Directory</h1>
       <p class="text-sm text-gray-600 mt-1">Save Employee Details</p>
     </div>
+
+    <!-- Form Card -->
+    <div class="bg-white shadow-md rounded-lg border border-gray-200 p-6">
+      <form th:action="@{/employees/save}" th:object="${employee}" method="post" class="space-y-5">
+
+      </form>
+
+    </div>
     <h3>Employee Directory</h3>
   </div>
 </body>
