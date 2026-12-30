@@ -29,5 +29,8 @@ public class EmployeeController {
 
     // get the employees from db
     List<Employee> theEmployees = employeeService.findAll();
+
+    // add to the spring model
+    theModel.addAttribute("employees", theEmployees);
   }
 }
