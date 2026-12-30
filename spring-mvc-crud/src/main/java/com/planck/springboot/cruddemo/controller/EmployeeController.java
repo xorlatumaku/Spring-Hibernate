@@ -25,7 +25,7 @@ public class EmployeeController {
 
   // add mapping for "/list"
   @GetMapping("/list")
-  public String listEmployee(Model theModel) {
+  public String listEmployees(Model theModel) {
 
     // get the employees from db
     List<Employee> theEmployees = employeeService.findAll();
