@@ -25,6 +25,12 @@
           role="alert">
           Invalid username or password.
         </div>
+
+        <!-- Logout Confirmation Alert -->
+        <div th:if="${param.logout}" class="p-3 text-sm text-green-700 bg-green-50 border border-green-200 rounded-lg"
+          role="alert">
+          You have been logged out.
+        </div>
       </form>
     </div>
   </div>
