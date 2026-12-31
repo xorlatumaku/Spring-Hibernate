@@ -26,6 +26,12 @@ public class DemoSecurityConfig {
         .roles("EMPLOYEE", "MANAGER")
         .build();
 
-    return new InMemoryUserDetailsManager(andrej, kaplan);
+    UserDetails amodei = User.builder()
+        .username("amodei")
+        .password("{noop}xyz@123!")
+        .roles("EMPLOYEE", "MANAGER", "ADMIN")
+        .build();
+
+    return new InMemoryUserDetailsManager(andrej, kaplan, amodei);
   }
 }
