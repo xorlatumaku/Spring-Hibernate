@@ -53,6 +53,7 @@ public class EmployeeController {
   @GetMapping("/showFormForUpdate")
   public String showFormForUpdate(@RequestParam("employeeId") int theId, Model theModel) {
     Employee theEmployee = employeeService.findById(theId);
+    theModel.addAttribute("employee", theEmployee);
   }
 
   @PostMapping("/save")
