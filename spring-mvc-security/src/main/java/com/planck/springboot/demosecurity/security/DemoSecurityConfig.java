@@ -40,10 +40,13 @@ public class DemoSecurityConfig {
   @Bean
   public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
     http.authorizeHttpRequests(configurer -> configurer
+        .requestMatchers("/tailwind.css", "/css/**").permitAll()
         .anyRequest().authenticated())
-        .formLogin(form -> form.loginPage("/showMyLoginPage")
+        .formLogin(form -> form
+            .loginPage("/showMyLoginPage")
             .loginProcessingUrl("/authenticateTheUser")
             .permitAll());
+
     return http.build();
   }
 }
