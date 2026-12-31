@@ -54,6 +54,7 @@ public class EmployeeController {
   public String showFormForUpdate(@RequestParam("employeeId") int theId, Model theModel) {
     Employee theEmployee = employeeService.findById(theId);
     theModel.addAttribute("employee", theEmployee);
+    return "employees/employee-form";
   }
 
   @PostMapping("/save")
