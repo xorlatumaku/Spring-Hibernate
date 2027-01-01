@@ -41,6 +41,9 @@ public class DemoSecurityConfig {
   public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
     http.authorizeHttpRequests(configurer -> configurer
         .requestMatchers("/tailwind.css", "/css/**").permitAll()
+        .requestMatchers("/").hasRole("EMPLOYEE")
+        .requestMatchers("/leaders/**").hasRole("MANAGERS")
+        .requestMatchers("/systems/**").hasRole("ADMIN")
         .anyRequest().authenticated())
         .formLogin(form -> form
             .loginPage("/showMyLoginPage")
