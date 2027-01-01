@@ -45,8 +45,9 @@ public class DemoSecurityConfig {
         .formLogin(form -> form
             .loginPage("/showMyLoginPage")
             .loginProcessingUrl("/authenticateTheUser")
+            .permitAll())
+        .logout(logout -> logout
             .permitAll());
-
     return http.build();
   }
 }
