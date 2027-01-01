@@ -20,16 +20,19 @@
 
   <hr>
 
-  <!-- Add /leaders link -for managers -->
-  <p>
-    <a th:href="@{/leaders}">Leadership Meeting</a>
-  </p>
-  <hr>
+  <div sec:authorize="hasRole('MANAGER')">
+    <!-- Add /leaders link -for managers -->
+    <p>
+      <a th:href="@{/leaders}">Leadership Meeting</a>
+    </p>
+  </div>
 
-  <!-- Add /systems link -for admins -->
-  <p>
-    <a th:href="@{/systems}">IT Systems Meeting</a>
-  </p>
+  <div sec:authorize="hasRole('ADMIN')">
+    <!-- Add /systems link -for admins -->
+    <p>
+      <a th:href="@{/systems}">IT Systems Meeting</a>
+    </p>
+  </div>
 
 
   <!-- display username and role -->
